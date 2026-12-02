@@ -16,6 +16,7 @@ Contact: softnova.global@gmail.com
 - Your Access time record.
 - Your Firebase Authentication account.
 - Data on your phone, if you choose this option. You can also clear it by clearing app data in Android settings or uninstalling the app.
+- Data that is stored only on your phone, if you choose to delete phone data (or when you sign out): saved parking spots (with address and note), the OBD adapter you chose for each vehicle, diagnostic profile choices, supported-value lists and Cockpit sheets (their names, values, styles and arrangement). This data was never in the cloud, so there is nothing of it on our servers.
 
 ## What may remain
 
