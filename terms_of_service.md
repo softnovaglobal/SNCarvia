@@ -1,6 +1,6 @@
 # Carvia Terms of Service and Membership Agreement
 
-Last updated: 30 December 2026
+Last updated: 11 December 2026
 Provider: Soft Nova, Türkiye, Istanbul, softnova.global@gmail.com
 
 By creating an account or using Carvia you agree to these terms. If you do not agree, do not use the app. See also our [Privacy Policy](privacy_policy.md).
