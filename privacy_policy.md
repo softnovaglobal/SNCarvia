@@ -1,6 +1,6 @@
 # Carvia Privacy Policy
 
-Last updated: 31 December 2026
+Last updated: 30 December 2026
 App: Carvia (Android package `com.sn.carvia`), version 0.7 and later
 Developer / data controller: Soft Nova, Türkiye, Istanbul
 Contact (privacy and deletion requests): softnova.global@gmail.com
