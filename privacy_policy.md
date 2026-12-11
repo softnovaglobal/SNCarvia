@@ -1,6 +1,6 @@
 # Carvia Privacy Policy
 
-Last updated: 2 December 2026
+Last updated: 31 December 2026
 App: Carvia (Android package `com.sn.carvia`), version 0.7 and later
 Developer / data controller: Soft Nova, Türkiye, Istanbul
 Contact (privacy and deletion requests): softnova.global@gmail.com
@@ -39,6 +39,7 @@ This data is stored on your device. If you sign in, it is also stored in the clo
 - Access time: some features use a usage-based "Access time" balance. New signed-in accounts receive a welcome amount once. Watching a rewarded ad adds more. We store in Firestore, under your account or anonymous ID, the amount granted, the amount used, and timestamps of the last grant and open usage interval.
 - Welcome marker (anti-abuse): to give the welcome amount only once per email address, we store a marker record whose name contains your lower-cased email address and which holds your account ID. This marker is not removed when you delete your account (see section 9).
 - Advertising: Carvia shows ads with Google AdMob (rewarded, native and banner ads). AdMob may use your device's advertising ID and other device and ad-interaction data to serve and measure ads, including personalized ads where permitted and where you have given consent. See section 7.
+- Beygir purchases: Beygir packs (1,000 or 10,000) can be bought in the phone app through Google Play. Google Play processes the payment; we never receive your card or payment details. To credit the right account once, we store in Cloud Firestore (`beygirPurchases`) a one-way hash of the purchase token (never the token), your account ID, the pack amount and the time, and send a one-way hash of your account ID to Google Play with the purchase. These records are kept after account deletion only to prevent the same purchase from being credited again.
 - Purchases: the app contains Google Play Billing code to check subscription entitlement. A paid PRO subscription (which could remove ads and Access time limits) is not available in this version and may be added in the future. If it is added, Google Play will process payments; we will not receive your card details, and this policy will be updated.
 
 ### 2.6 Technical and crash data
